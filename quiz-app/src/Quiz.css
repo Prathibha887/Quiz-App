@@ -1,0 +1,129 @@
+.container{
+    width: 640px;
+    margin: auto;
+    margin-top: 150px;
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 40px 50px;
+    
+
+}
+
+.container hr{
+    height: 2px;
+    border: none;
+    background: #e105c4;
+}
+
+.container h2{
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding-left: 15px;
+    background-color: #4b5563;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.container ul li:hover {
+  background-color: #6b7280; /* Tailwind gray-500 */
+}
+
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 65px;
+    background-color:  #e105c4;
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.container .index{
+    margin: auto;
+    font-size: 20px;
+}
+
+.container ul li.correct {
+  background-color: #dffff2;
+  color: black;
+  border-color: #00d397;
+}
+
+.container ul li.wrong {
+  background: #ffebeb;
+  color: black;
+  border-color: #ff4a4a;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+    margin-top: 50px;
+    overflow: scroll;
+  }
+  .container h2{
+    font-size: 95%;
+  }
+
+   .container ul li{
+    font-size: 95%;
+  }
+
+  .container button{
+    width: 120px;
+    height: 50px;
+    font-size: 90%;
+  }
+ .container  .index{
+    font-size: 95%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    margin-top: 50px;
+    padding: 15px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .container h2 {
+    font-size: 18px;
+  }
+
+  .container ul li {
+    font-size: 16px;
+    height: 50px;
+    margin-bottom: 15px;
+  }
+
+  .container button {
+    width: 180px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .container .index {
+    font-size: 16px;
+  }
+}
